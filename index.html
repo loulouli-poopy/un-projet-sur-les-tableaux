@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tableaux | HTML 5</title>
+    <style>
+        table,
+        tr,
+        td,
+        th {
+            border: 1px solid #000000;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Tableaux HTML 5</h1>
+
+    <caption>Ventes T1</caption>
+    <table>
+        <thead>
+            <td colspan="4">Ventes du 1<sup>er</sup> trimestre</td>
+            <tr><!--tr, le r veut dire row qui veut dire ligne-->
+                <th> - </th>
+                <th>janvier</th>
+                <th>fevrier</th>
+                <th>mars</th>
+            <tr> <!--donc ici ils vont s'aligner et avec les ayres on va créer des coolonne-->
+        </thead>
+
+        <tbody>
+            <tr> <!--la ca fait des ligne. ca se positionne en ligne-->
+                <td>Pierre</td>
+                <td>65 800</td>
+                <td>53 200</td>
+                <td>46 400</td>
+            </tr>
+            <tr>
+                <td>Paul</td>
+                <td>88 000</td>
+                <td>51 500</td>
+                <td>62 300</td>
+            </tr>
+            <tr>
+
+                <td rowspan="2">Jacques</td>
+                <td>74 400</td>
+                <td>64 200</td>
+                <td>78 900</td>
+            </tr>
+            <tr>
+                <td>68 100</td>
+                <td>76 700</td>
+                <td>99 500</td>
+
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Total</td>
+                <td>228 200</td>
+                <td>168 900</td>
+                <td>187 600</td>
+            </tr>
+        </tfoot>
+    </table>
+    <hr>
+
+
+
+
+</body>
+
+</html>
